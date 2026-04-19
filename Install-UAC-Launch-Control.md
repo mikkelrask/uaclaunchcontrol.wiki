@@ -2,20 +2,20 @@
 
 ## Windows
 
-Download the installer from the [releases](https://github.com/mikkelrask/uaclaunchcontrol/releases).
+Download the setup file from the [releases](https://github.com/mikkelrask/uaclaunchcontrol/releases).
 
 Scroll down to **Assets** and find the Windows installer - ending with `.exe`, i.e: **`uac-launch-control-0.2.41-setup.exe`**  
 
-When download has finished, double click the downloaded file, and the installer will take care of the rest.
+When download has finished, double click the downloaded file, follow any on screen instructions and the installer will take care of the rest.
 
 ### Run warning!
-Please note that you *will* get a warning about **"Windows prevented an application from running"**.  
+Please note that you will get a warning about **"Windows prevented an application from running"**.  
 You will need to click **Run anyway** to be able to install the application.
 
 ***
 
 ## MacOS
-Download either the `dmg`-image from the [releases](https://github.com/mikkelrask/uaclaunchcontrol/releases).
+Download the `dmg`-image from the [releases](https://github.com/mikkelrask/uaclaunchcontrol/releases).
 
 Under **Assets** find the release ending with `.dmg`, i.e: `uac-launch-control-0.2.41.dmg`
 
