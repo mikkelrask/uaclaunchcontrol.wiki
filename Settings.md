@@ -1,4 +1,4 @@
-To access the application **Settings** click the cog-icon `` in the **top navigation** bar, to open the **core_settings**.
+To access the application **Settings** click the cog-icon (``) in the **top navigation** bar, to open the **core_settings**.
 
 ## General tab
 
@@ -23,8 +23,13 @@ On this tab, you can specify your paths for your **Source Port**, **Wads**, **Mo
 | **Saves** | `~/.config/uac/saves` | When creating a new **Game Instance** a new subdirectory will be created, to not mix up your saves. This will be a _slugified_ version of the game instance title, i.e the saves-directory for **Dragon Sector (Remake)** will be in `~/.config/uac/saves/dragon-sector-remake` |
 | Screenshots | `~/Pictures/UAC Launch Control/Screenshots` | Uses your source ports default naming inside the directory |
 
+All values can be changed to your liking/setup. 
+The paths can be input manually or by clicking the folder icon (``), to navigate to a directory of your choosing via the file picker that opens.  
+
 ### Note on `~`
-The tilde character (`~`) expands to your users **Home directory**, which on **Windows** is `C:\Users\YOUR-NAME`, on **MacOS** to /Users/YOUR-NAME` and on Linux typically `/home/YOUR-USER`
+The tilde character (`~`) automatically expands to your users **Home directory**. 
+
+On **Windows** is `C:\Users\YOUR-NAME`, on **MacOS** to `/Users/YOUR-NAME` and on **Linux** _typically_ `/home/YOUR-USER`
 
 ## Wad Config tab
 On this page you can set values, like the **Shown name** and **Icon**, as well as specify if a **wad** requires specific **Launch parameters** or a special **source port** for all base game wads in your **Wad directory**.   
