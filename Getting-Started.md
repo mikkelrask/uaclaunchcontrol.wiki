@@ -20,7 +20,7 @@ This will show you the form to create the actual game instance.
 - **Base wad** (i.e `FreeDoom: Phase 2`) 
 
 These are the only required to create a game.
-<img width="1241" height="950" alt="image" src="https://github.com/user-attachments/assets/0cb2b0c2-aac1-48dd-87e9-497d43283383" />
+<img alt="image" src="https://github.com/user-attachments/assets/0cb2b0c2-aac1-48dd-87e9-497d43283383" />
 
 #### Optional fields
 The Screenshot field can be used to paste an URL for a screenshot or any online image, which will be used as the **Game Instance "fron cover"** on the **Launch** page, just as the description will be shown there, when hovering the individual **game card**.
