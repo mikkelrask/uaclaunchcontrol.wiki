@@ -1,3 +1,4 @@
+## Getting Started
 A brief walk-through on getting started with the **UAC Launch Control** application.
 
 ## 1. Download and install the application
