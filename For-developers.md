@@ -2,6 +2,8 @@ A little about the technical details about the **UAC Launch Control** app - if y
 
 You can also check out the more detailed explanation about the project and its structure on **DeepWiki**: https://deepwiki.com/mikkelrask/uaclaunchcontrol
 
+**Note:** _this document gets outdated pretty quick here in the early development phase, so if you run into any trouble please just let me know, and I'll gladly help out, and update the page accordingly._
+
 ## Architecture
 
 ### Technology Stack
