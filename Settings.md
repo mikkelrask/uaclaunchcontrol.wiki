@@ -27,7 +27,9 @@ On this tab, you can specify your paths for your **Source Port**, **Wads**, **Mo
 The tilde character (`~`) expands to your users **Home directory**, which on **Windows** is `C:\Users\YOUR-NAME`, on **MacOS** to /Users/YOUR-NAME` and on Linux typically `/home/YOUR-USER`
 
 ## Wad Config tab
-On this page you can set values, like the **Shown name** and **Icon**, as well as specify if a **wad** requires specific **Launch parameters** or a special **source port** for all base game wads in your **Wad directory**. 
+On this page you can set values, like the **Shown name** and **Icon**, as well as specify if a **wad** requires specific **Launch parameters** or a special **source port** for all base game wads in your **Wad directory**.   
+
+<img width="889" style="margin:0 auto;" alt="image" src="https://github.com/user-attachments/assets/ed6e313f-5c02-4891-b1af-8e68166122cf" />
 
 By default the application will recognize the following mods: `doom.wad`, `doomu.wad`, `doom2.wad`, `doomii.wad`, `tnt.wad`, `plutonia.wad`, `freedoom1.wad`, `freedoom2.wad`, `heretic.wad`, `hexen.wad`, `hexdd.wad`, `strife.wad` and supplies a "pretty name" and default icon for all of these. These values will be used in the **base game** drop down selectors, and used in the **sidebar** to filter game instances by their **base game wad**.
 
