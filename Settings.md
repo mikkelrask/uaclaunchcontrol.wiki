@@ -21,7 +21,7 @@ On this tab, you can specify your paths for your **Source Port**, **Wads**, **Mo
 | **Wads** | `~/.config/uac/wads` | This is where the application expects your different base game wads to live. | 
 | **Mods** | `~/.config/uac/mods` | This directory will create a **per-game .json** file for every **Game Instance** you create. **Mod _files_** will be copied (not moved) to a `files` subdirectory of your `mods`-directory.|
 | **Saves** | `~/.config/uac/saves` | When creating a new **Game Instance** a new subdirectory will be created, to not mix up your saves. This will be a _slugified_ version of the game instance title, i.e the saves-directory for **Dragon Sector (Remake)** will be in `~/.config/uac/saves/dragon-sector-remake` |
-| Screenshots | `~/Pictures/UAC Launch Control/Screenshots` | Uses your source ports default naming inside the directory |
+| Screenshots | `~/Pictures/UAC Launch Control/screenshots` | Uses your source ports default naming inside the directory |
 
 All values can be changed to your liking/setup. 
 The paths can be input manually or by clicking the folder icon (``), to navigate to a directory of your choosing via the file picker that opens.  

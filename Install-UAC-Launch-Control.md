@@ -3,7 +3,7 @@
 ## Windows
 
 1. **Download the setup file from the [releases](https://github.com/mikkelrask/uaclaunchcontrol/releases).**  
-Scroll down to **Assets** and find the Windows installer - ending with `.exe`, i.e: **`uac-launch-control-0.2.41-setup.exe`**  
+Scroll down to **Assets** and find the Windows installer - ending with `.exe`  
 
 2. **When download has finished, double click the downloaded file, follow any on screen instructions and the installer will take care of the rest.**
 
@@ -15,7 +15,7 @@ You will need to click **Run anyway** to be able to install the application.
 
 ## MacOS
 1. Download the `dmg`-image from the [releases](https://github.com/mikkelrask/uaclaunchcontrol/releases).  
-Under **Assets** find the release ending with `.dmg`, i.e: `uac-launch-control-0.2.41.dmg`
+Under **Assets** find the release ending with `.dmg`
 
 2. When the download finishes, double click the `.dmg` file to mount the image
 3. Drag-and-drop the **UAC Launch Control** app-icon to the **Applications** directory.
@@ -40,11 +40,11 @@ If you don't want to use the AppImage version you can use the `.deb` package on 
 
 2. Open a terminal, and install with `apt`
 ```
-sudo apt install /PATH/TO/DOWNLOAD/uac-launch-control_0.2.41_amd64.deb
+sudo apt install /PATH/TO/DOWNLOAD/uac-launch-control_VERSION_amd64.deb
 ```
 
 If you are unsure about `/PATH/TO/DOWNLOAD/` you can simply type the first part of the command, and drag-and-drop the file into the terminal window, and hit enter.  
-\*This will install the **0.2.41** version - take note of what version you're downloading, as this number changes on each update.
+\*Take note of what version you're downloading, as this number changes on each update.
 
 ***
 

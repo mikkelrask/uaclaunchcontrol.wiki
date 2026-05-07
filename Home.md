@@ -38,7 +38,7 @@ You can give the mod file a "pretty name"/title, if your mod file has a abbrevia
 - Below the mod file instances, you can drag/drop their load order, if the mod files require a specific order of loading.  
 <img alt="image" src="https://github.com/user-attachments/assets/2bde6e58-d404-4b4c-9d0a-a5848604e0e4" />
 
-- Click the **Create Protocol** at the button when you have filled out and set the information to your want.  
+- Click the **Create protocol** button when you have filled out and set the information to your want.  
 
 A notification will now confirm that the game instance has been created and you will be returned to the main **Launch** overview.
 
