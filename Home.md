@@ -1,51 +1,50 @@
-## Getting Started
-A brief walk-through on getting started with the **UAC Launch Control** application.
+A brief walk-through on getting started with UAC Launch Control.
 
-## 1. Download and install the application
-Follow the steps in the **[Install wiki](https://github.com/mikkelrask/uaclaunchcontrol/wiki/Install-UAC-Launch-Control)** to install **UAC Launch Control** on your system.
+## 1. Download and install
 
-## 2. Checking and setting default paths
-When you open the application the first time, its recommended to check all default paths are correct and to your liking.
+Follow the steps in the **[Install wiki](https://github.com/mikkelrask/uaclaunchcontrol/wiki/Install-UAC-Launch-Control)**.
 
-See **[Settings -> Paths tab](https://github.com/mikkelrask/uaclaunchcontrol/wiki/Settings#paths-tab)** for more.
+## 2. Configure source ports
 
-## 3. Install you first game instance
-In **UAC Launch Control** a **Game Instance** is referring to the specific combination of wads, mods and load orders. It is basically what dictates the final run command that the application gets rid of.
+**vE1M0.3.1** supports multiple source ports — you can add different engines (GZDoom, UZDoom, Zandronum, etc.) and pick which one to use per game instance.
 
-### 3.1. Click the **Install** tab in the **top navigation**
+- Click the **cog icon** → **Paths** tab → **Source Ports** section.
+- Click **+ Add Port** to browse for an executable, give it a name, and pick its family.
+- Set a **default port** (used when no specific port is assigned to an instance).
 
-This will show you the form to create the actual game instance.  
+See the **[Manage source ports](https://github.com/mikkelrask/uaclaunchcontrol/wiki/Manage-source-ports)** page for full details.
 
-**Fill out the required fields as you please:**
-- A **Label/title** (i.e `Project Brutality Phase 2`) 
-- **Base wad** (i.e `FreeDoom: Phase 2`) 
+> **Upgrading from an earlier version?** Your old single source port path is **automatically migrated** on first launch.
 
-These are the only required to create a game.
-<img alt="image" src="https://github.com/user-attachments/assets/0cb2b0c2-aac1-48dd-87e9-497d43283383" />
+You can also set directories for **WADs**, **Mods**, **Saves** and **Screenshots** on the same tab — see **[Settings → Paths tab](https://github.com/mikkelrask/uaclaunchcontrol/wiki/Settings#paths-tab)**.
 
-#### Optional fields
-The Screenshot field can be used to paste an URL for a screenshot or any online image, which will be used as the **Game Instance "fron cover"** on the **Launch** page, just as the description will be shown there, when hovering the individual **game card**.
+## 3. Install your first game instance
 
-The rest will be prefilled according to your applications **[core_settings](https://github.com/mikkelrask/uaclaunchcontrol/wiki/Settings)**. 
+A **Game Instance**m, or "Protocol", is the combination of wads, mods, and load order that produces the final launch command.
 
-### 3.2 Add a Mod File
-- Click the **+ Add file** button.  
-This will add a mod file instance, where you can use the folder icon (``) button to select a mod file on your file system.  
-You can give the mod file a "pretty name"/title, if your mod file has a abbreviated or shorthand name - this "pretty name" is what your mod file will be referred to in you mod file catalog.
+### 3.1 Click the **Install** tab
 
-- Clicking the **+ Add file** button again lets you add another file in the exact same way, or you can click the **Catalog** drop down to any mods already in your Mod File Catalog.  
+This page can be accessed by pressing the `i` key from anywhere in the application (see [Keyboard shortcuts](Keyboard-shortcuts.md)).
 
-- Below the mod file instances, you can drag/drop their load order, if the mod files require a specific order of loading.  
-<img alt="image" src="https://github.com/user-attachments/assets/2bde6e58-d404-4b4c-9d0a-a5848604e0e4" />
+Fill out the form:
 
-- Click the **Create protocol** button when you have filled out and set the information to your want.  
+- **Label/title** (required) — e.g. `Project Brutality Phase 2`
+- **Base wad** (required) — e.g. `FreeDoom: Phase 2`
+- **Source Port** — a combobox populated from your configured ports (see [Manage source ports](https://github.com/mikkelrask/uaclaunchcontrol/wiki/Manage-source-ports))
+- **Screenshot URL** (optional) — displayed as the game card cover on the Launch page
+- **Description** (optional) — shown when hovering the game card
+- Remaining fields are prefilled from **[core_settings](https://github.com/mikkelrask/uaclaunchcontrol/wiki/Settings)**
 
-A notification will now confirm that the game instance has been created and you will be returned to the main **Launch** overview.
+### 3.2 Add mod files
 
-## 4. Rip and tear
-- On the Launch view hover your newly created **Game Instances/Protocol**.  
-This brings its description into view, as well as a **Launch** and **Adjust** button.  
+- Click **+ Add file** — use the folder icon to select a mod file on your system.
+- Give it a "pretty name" — this is how it appears in your mod file catalog.
+- Click **+ Add file** again to add more, or use the **Catalog** dropdown for previously added mods.
+- Drag/drop mod files to set their load order.
 
-- Give the **Launch** button a click to get ripping and tearing.
-<img alt="image" src="https://github.com/user-attachments/assets/c2c04575-4516-4c17-831c-3927dbe07d9d" />
+Click **Create protocol** when done. A notification confirms the game instance has been created and you're returned to the Launch view.
 
+## 4. Launch
+
+- On the **Launch** view, hover a game instance to see its description and reveal **Launch** and **Adjust** buttons.
+- Click **Launch** to start.
