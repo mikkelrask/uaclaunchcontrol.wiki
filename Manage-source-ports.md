@@ -1,8 +1,9 @@
 As of **vE1M0.3.1**, you can configure multiple source ports (different engines or different versions of the same engine) and pick which one to use per game instance.
 
+![Source Port Settings](source-port-settings.png)
 ## Accessing source ports
 
-Click the **cog icon** in the top navigation → **core_settings** → **Paths** tab. The **Source Ports** section is at the top under **CORE INFRASTRUCTURE**.
+Click the **cog icon** (``) in the top navigation → **core_settings** → **Paths** tab. The **Source Ports** section is at the top under **CORE INFRASTRUCTURE**.
 
 ## Adding a source port
 
@@ -18,19 +19,6 @@ Click the **cog icon** in the top navigation → **core_settings** → **Paths**
    | **Family** | Engine variant used for modpack import matching (see below). |
 
 4. Click **Save**.
-
-## Families
-
-Family is auto-detected from the filename but can be changed manually. Used when importing modpacks to match the old `sourcePort` string against your configured ports.
-
-| Family | Typical engines |
-|--------|----------------|
-| `uzdoom` | UZDoom (default/recommended) |
-| `gzdoom` | GZDoom |
-| `zdoom` | ZDoom (legacy) |
-| `zandronum` | Zandronum (multiplayer) |
-| `lzdoom` | LZDoom (legacy hardware) |
-| `other` | PrBoom+, Odamex, Eternity Engine, DSDA-Doom, etc. |
 
 ## Setting a default
 
@@ -49,19 +37,11 @@ Click the **eye icon** to toggle visibility in game instance selectors. Hidden p
 
 When installing or editing a game instance, the **Source Port** field is a filterable combobox showing only non-ignored ports (name, family badge, version). No free-text entry — you must pick from the list.
 
-### Importing modpacks
-
-When importing a `.uac-modpack` file, the app matches the old `sourcePort` string against your configured ports by:
-1. Exact name match (case-insensitive)
-2. Partial match against name/family
-3. Falls back to the default port
-
 ## Migration from vE1M0.3.0 and earlier
 
 On first launch after updating, the old single `sourcePortPath` is automatically converted into a port entry named `"Default (migrated)"` with family auto-detected and set as default. Old mod files using the legacy `sourcePort` string are backfilled to `sourcePortId`. Your original path is preserved throughout.
 
 ## Fallback chain
-
 When launching a game, the executable is resolved in this order:
 1. The port referenced by the game instance (`sourcePortId`)
 2. The default port (`defaultSourcePortId`)
