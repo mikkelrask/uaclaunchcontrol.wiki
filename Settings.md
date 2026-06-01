@@ -2,9 +2,10 @@ To open **Settings**, click the **cog icon** in the top navigation bar.
 
 ## General tab
 
-- **Theme** - toggle between Dark and Light mode.
-- **Launch Command Preview** - toggles the preview of a launch cmd in the **Install page** and in the per-game settings modal.
+- **Theme** - toggle between Dark, Light, "Terminal" (green phosphor), and Custom theme looks.
 - **Database link** - changes the navigation shortcut in the top bar to your preferred mod source (ModDB, ZDoom Forum, DoomWorld, Itch.io).
+- **Default View** - sets the starting view mode for the Games page. Choose between **Grid** (card tiles), **List** (compact rows), or **Detail** (full info panels). The active view is remembered across sessions and when navigating back from the Install page.
+- **Launch Command Preview** - toggles the preview of a launch command in the **Install page** and in the per-game settings modal (default: on).
 - **Auto-update** - toggle automatic update checks on startup (default: on).
 - **Registry Lookup** - enable mod file lookups in the online UAC Registry when adding files to your catalog (available from vE1M0.3.0).
 - **Manual update check** - check for updates even if auto-update is off.
@@ -66,4 +67,7 @@ The application auto-detects these WADs: `doom.wad`, `doomu.wad`, `doom2.wad`, `
 
 ## Advanced settings tab
 
-No user-configurable options here - system reserved.
+**UPDATE**: _No longer requires the RED KEYCARD!_  
+Now it gives the option for you to theme the application to your liking. 
+
+See [Theming](./Theming.md) for more.

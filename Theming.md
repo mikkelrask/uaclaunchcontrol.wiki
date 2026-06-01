@@ -53,10 +53,9 @@ The values use the **HSL color model**:
 - **lightness**: 0–100% (brightness; `0%` = black, `100%` = white)
 
 #### Example
-![Theming example](./example-theme.png)
+![Theming example](https://github.com/mikkelrask/uaclaunchcontrol/blob/main/IMG/0.3.4-details.png?raw=true)
 ```
 .custom {
-  /* === CORE SHADCN === */
   --background: 265 50% 4%;
   --foreground: 180 30% 95%;
 
